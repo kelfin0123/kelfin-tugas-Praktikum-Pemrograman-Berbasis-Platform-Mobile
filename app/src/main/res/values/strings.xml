@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulator Sederhana</string>
+
+    <!-- Hints & labels -->
+    <string name="hint_angka_pertama">Masukkan angka pertama</string>
+    <string name="hint_angka_kedua">Masukkan angka kedua</string>
+    <string name="btn_hitung">Hitung</string>
+    <string name="label_hasil_default">Hasil akan ditampilkan di sini</string>
+
+    <!-- Tanda tangan -->
+    <string name="author_name">Dibuat oleh Ahmad Kelfin Maulana</string>
+
+    <!-- (contoh) array operator, kalau belum ada -->
+    <string-array name="operator_array">
+        <item>+</item>
+        <item>-</item>
+        <item>x</item>
+        <item>/</item>
+    </string-array>
+</resources>
